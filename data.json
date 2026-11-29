@@ -426,7 +426,7 @@
       "FechaFracPozo3": "46348",
       "FechaFracPozo4": "46354",
       "FechaFracPozo5": "46351",
-      "FechaFracPozo6": "WL",
+      "FechaFracPozo6": "FT2",
       "Fila": "#19",
       "SecuenciaPozo1": "",
       "SecuenciaPozo2": "46348.3333333333",
@@ -445,7 +445,7 @@
       "FechaFracPozo1": "",
       "FechaFracPozo2": "46348",
       "FechaFracPozo3": "46348",
-      "FechaFracPozo4": "FT2",
+      "FechaFracPozo4": "Fracturando.. ",
       "FechaFracPozo5": "46352",
       "FechaFracPozo6": "",
       "Fila": "#20",
@@ -572,7 +572,7 @@
       "FechaFracPozo2": "46355",
       "FechaFracPozo3": "46353",
       "FechaFracPozo4": "",
-      "FechaFracPozo5": "FT3",
+      "FechaFracPozo5": "FT1",
       "FechaFracPozo6": "",
       "Fila": "#26",
       "SecuenciaPozo1": "",
@@ -633,7 +633,7 @@
     {
       "FechaFracPozo1": "",
       "FechaFracPozo2": "",
-      "FechaFracPozo3": "Fracturando.",
+      "FechaFracPozo3": "46355",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
       "FechaFracPozo6": "",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-11-29T12:28:33.2674961Z",
+  "lastUpdate": "2026-11-29T15:50:10.8646455Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1252,15 +1252,15 @@
     },
     {
       "ITEM": "Etapa Acumuladas Realizadas",
-      "STOCK": "134"
+      "STOCK": "135"
     },
     {
       "ITEM": "Etapas Faltantes",
-      "STOCK": "202"
+      "STOCK": "201"
     },
     {
       "ITEM": "Avance Fractura",
-      "STOCK": "0.398809523809524"
+      "STOCK": "0.401785714285714"
     },
     {
       "ITEM": "Etapas/días calendario",
@@ -1272,7 +1272,7 @@
     },
     {
       "ITEM": "Etapas Realizadas Hoy",
-      "STOCK": "3"
+      "STOCK": "4"
     },
     {
       "ITEM": "Vel E/d (last 5 days)",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46390.2213323875"
+      "STOCK": "46390.1900152379"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
