@@ -447,7 +447,7 @@
       "FechaFracPozo3": "46348",
       "FechaFracPozo4": "46355",
       "FechaFracPozo5": "46352",
-      "FechaFracPozo6": "",
+      "FechaFracPozo6": "F1",
       "Fila": "#20",
       "SecuenciaPozo1": "",
       "SecuenciaPozo2": "46349.0729166667",
@@ -654,7 +654,7 @@
     {
       "FechaFracPozo1": "",
       "FechaFracPozo2": "",
-      "FechaFracPozo3": "FT2",
+      "FechaFracPozo3": "46358",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
       "FechaFracPozo6": "",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-02T15:15:35.6333889Z",
+  "lastUpdate": "2026-12-02T15:16:09.4113276Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46402.8290084386"
+      "STOCK": "46402.8291947811"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
