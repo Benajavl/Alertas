@@ -627,7 +627,7 @@
       "TPNPozo2": "4693",
       "TPNPozo3": "5177",
       "TPNPozo4": "",
-      "TPNPozo5": "5110",
+      "TPNPozo5": "5116",
       "TPNPozo6": ""
     },
     {
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-03T09:30:40.0745800Z",
+  "lastUpdate": "2026-12-03T09:31:45.6487279Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46404.033012748"
+      "STOCK": "46404.033590873"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
