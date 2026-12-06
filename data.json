@@ -716,7 +716,7 @@
     },
     {
       "FechaFracPozo1": "",
-      "FechaFracPozo2": "Fracturar",
+      "FechaFracPozo2": "FRACTURANDO",
       "FechaFracPozo3": "46361",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-06T18:49:41.4867028Z",
+  "lastUpdate": "2026-12-06T19:30:44.3763263Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46393.0286234954"
+      "STOCK": "46393.0583667824"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
