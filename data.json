@@ -759,7 +759,7 @@
     {
       "FechaFracPozo1": "",
       "FechaFracPozo2": "",
-      "FechaFracPozo3": "WL1 Bubba BD",
+      "FechaFracPozo3": "Bubba BD",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
       "FechaFracPozo6": "",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-06T21:25:29.7251327Z",
+  "lastUpdate": "2026-12-06T21:56:58.0216417Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46393.137297338"
+      "STOCK": "46393.1599236111"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
