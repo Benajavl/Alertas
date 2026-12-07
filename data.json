@@ -592,7 +592,7 @@
       "FechaFracPozo1": "",
       "FechaFracPozo2": "46358",
       "FechaFracPozo3": "46354",
-      "FechaFracPozo4": "Bubba BD Erosivo",
+      "FechaFracPozo4": "WL",
       "FechaFracPozo5": "46358",
       "FechaFracPozo6": "",
       "Fila": "#27",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-07T11:04:06.5852056Z",
+  "lastUpdate": "2026-12-07T11:04:44.7150049Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46386.865230399"
+      "STOCK": "46386.8657878064"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
