@@ -8,10 +8,10 @@
       "FechaFracPozo5": "LCa-3377 CO FP1",
       "FechaFracPozo6": "LCa-3378 OIB FP2",
       "Fila": "",
-      "SecuenciaPozo1": "50",
+      "SecuenciaPozo1": "43",
       "SecuenciaPozo2": "55",
       "SecuenciaPozo3": "68",
-      "SecuenciaPozo4": "54",
+      "SecuenciaPozo4": "47",
       "SecuenciaPozo5": "56",
       "SecuenciaPozo6": "46",
       "TPNPozo1": "POZO #1",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-08T17:41:29.5870831Z",
+  "lastUpdate": "2026-12-08T17:42:41.4299834Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46386.9649563385"
+      "STOCK": "46386.9654861996"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
