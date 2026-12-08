@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-07T22:47:00.3040654Z",
+  "lastUpdate": "2026-12-08T06:54:34.2787930Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1264,15 +1264,15 @@
     },
     {
       "ITEM": "Etapas/días calendario",
-      "STOCK": "5.21608040201043"
+      "STOCK": "5.23902439024427"
     },
     {
       "ITEM": "Etapas Realizadas Ayer",
-      "STOCK": "7"
+      "STOCK": "6"
     },
     {
       "ITEM": "Etapas Realizadas Hoy",
-      "STOCK": "6"
+      "STOCK": "0"
     },
     {
       "ITEM": "Vel E/d (last 5 days)",
@@ -1280,11 +1280,11 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46386.9121665441"
+      "STOCK": "46387.2511124932"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
-      "STOCK": "173"
+      "STOCK": "179"
     },
     {
       "ITEM": "",
