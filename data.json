@@ -10,7 +10,7 @@
       "Fila": "",
       "SecuenciaPozo1": "43",
       "SecuenciaPozo2": "55",
-      "SecuenciaPozo3": "68",
+      "SecuenciaPozo3": "67",
       "SecuenciaPozo4": "47",
       "SecuenciaPozo5": "56",
       "SecuenciaPozo6": "46",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-08T17:42:41.4299834Z",
+  "lastUpdate": "2026-12-08T17:43:13.7725265Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1280,7 +1280,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46386.9654861996"
+      "STOCK": "46386.9660233524"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
