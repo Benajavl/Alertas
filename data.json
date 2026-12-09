@@ -864,7 +864,7 @@
     {
       "FechaFracPozo1": "",
       "FechaFracPozo2": "",
-      "FechaFracPozo3": "09/122026/",
+      "FechaFracPozo3": "46365",
       "FechaFracPozo4": "",
       "FechaFracPozo5": "",
       "FechaFracPozo6": "",
@@ -1492,7 +1492,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-09T23:25:11.2023440Z",
+  "lastUpdate": "2026-12-09T23:25:41.8311214Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1504,15 +1504,15 @@
     },
     {
       "ITEM": "Etapa Acumuladas Realizadas",
-      "STOCK": "193"
+      "STOCK": "194"
     },
     {
       "ITEM": "Etapas Faltantes",
-      "STOCK": "143"
+      "STOCK": "142"
     },
     {
       "ITEM": "Avance Fractura",
-      "STOCK": "0.574404761904762"
+      "STOCK": "0.577380952380952"
     },
     {
       "ITEM": "Etapas/días calendario",
@@ -1524,7 +1524,7 @@
     },
     {
       "ITEM": "Etapas Realizadas Hoy",
-      "STOCK": "6"
+      "STOCK": "7"
     },
     {
       "ITEM": "Vel E/d (last 5 days)",
@@ -1532,7 +1532,7 @@
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46386.880224149"
+      "STOCK": "46386.7332800245"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
