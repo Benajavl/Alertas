@@ -641,7 +641,7 @@
       "SecuenciaPozo1": "",
       "SecuenciaPozo2": "46359.5208333333",
       "SecuenciaPozo3": "46355.75",
-      "SecuenciaPozo4": "46364.0402777778",
+      "SecuenciaPozo4": "46365.0402777778",
       "SecuenciaPozo5": "46359.6597222222",
       "SecuenciaPozo6": "",
       "TPNPozo1": "",
@@ -719,7 +719,7 @@
       "FechaFracPozo2": "46362",
       "FechaFracPozo3": "46361",
       "FechaFracPozo4": "",
-      "FechaFracPozo5": "Fracturando",
+      "FechaFracPozo5": "46364",
       "FechaFracPozo6": "",
       "Fila": "#33",
       "SecuenciaPozo1": "",
@@ -740,14 +740,14 @@
       "FechaFracPozo2": "46363",
       "FechaFracPozo3": "46362",
       "FechaFracPozo4": "",
-      "FechaFracPozo5": "",
+      "FechaFracPozo5": "FT1",
       "FechaFracPozo6": "",
       "Fila": "#34",
       "SecuenciaPozo1": "",
       "SecuenciaPozo2": "46363.10625",
       "SecuenciaPozo3": "46361.875",
       "SecuenciaPozo4": "",
-      "SecuenciaPozo5": "",
+      "SecuenciaPozo5": "46365.1840277778",
       "SecuenciaPozo6": "",
       "TPNPozo1": "",
       "TPNPozo2": "4303",
@@ -1240,7 +1240,7 @@
       "TPNPozo6": ""
     }
   ],
-  "lastUpdate": "2026-12-09T10:27:43.6482727Z",
+  "lastUpdate": "2026-12-09T10:28:18.8675600Z",
   "stock": [
     {
       "ITEM": "Fecha inicio fractura",
@@ -1252,23 +1252,23 @@
     },
     {
       "ITEM": "Etapa Acumuladas Realizadas",
-      "STOCK": "188"
+      "STOCK": "189"
     },
     {
       "ITEM": "Etapas Faltantes",
-      "STOCK": "148"
+      "STOCK": "147"
     },
     {
       "ITEM": "Avance Fractura",
-      "STOCK": "0.55952380952381"
+      "STOCK": "0.5625"
     },
     {
       "ITEM": "Etapas/días calendario",
-      "STOCK": "5.28909952606672"
+      "STOCK": "5.31753554502406"
     },
     {
       "ITEM": "Etapas Realizadas Ayer",
-      "STOCK": "7"
+      "STOCK": "8"
     },
     {
       "ITEM": "Etapas Realizadas Hoy",
@@ -1276,15 +1276,15 @@
     },
     {
       "ITEM": "Vel E/d (last 5 days)",
-      "STOCK": "6.6"
+      "STOCK": "6.8"
     },
     {
       "ITEM": "Fecha Fin Frac",
-      "STOCK": "46387.7349682344"
+      "STOCK": "46386.9289058551"
     },
     {
       "ITEM": "ET Acumuladas día anterior",
-      "STOCK": "186"
+      "STOCK": "187"
     },
     {
       "ITEM": "",
